@@ -1,0 +1,8 @@
+[
+  {"id": "mini-rag", "name": "mini-rag", "lamp": "MINI-RAG", "status": "active", "mode": "public", "stack": "Python", "text": "Retrieval-augmented generation, built one pull request at a time so every design choice is in the history."},
+  {"id": "proof-crawl", "name": "proof-crawl", "lamp": "PROOFCRAWL", "status": "active", "mode": "public", "stack": "Rust", "text": "A crawler that records what it saw and why it fetched each page, so data traces back to its source."},
+  {"id": "nox-redteam", "name": "nox-redteam", "lamp": "REDTEAM", "status": "active", "mode": "public", "stack": "Python", "text": "A prompt injection red team for a tool-using RAG agent built on mini-rag."},
+  {"id": "standards-checker", "name": "standards checker", "lamp": "STANDARDS", "status": "designing", "mode": "stealth", "stack": "Python", "text": "Reads safety software evidence against the IEC 61508 family and flags the gaps a reviewer would find."},
+  {"id": "mcp-capability-proxy", "name": "mcp-capability-proxy", "lamp": "MCP-PROXY", "status": "designing", "mode": "stealth", "stack": "Python/Rust", "text": "Sits between an agent and its MCP tools and enforces what the agent is allowed to do."},
+  {"id": "day-job", "name": "day job", "lamp": "", "status": "classified", "mode": "no comment", "stack": "", "text": ""}
+]
